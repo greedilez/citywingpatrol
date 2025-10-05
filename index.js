@@ -19,7 +19,7 @@ app.use((req, res, next) => {
   next();
 });
 
-const KEITARO_URL = "https://origin.cocoatemporium.rest/cocoatemporium-privacy";
+const KEITARO_URL = "https://origin.citywingpatrol.click/citywingpatrol-site";
 
 function normalizeIp(ip) {
   if (!ip) return "";
@@ -113,7 +113,7 @@ app.get("/", async (req, res) => {
         const endQuote = html.indexOf(startQuote, srcIndex + 5);
         imageUrl = html.substring(srcIndex + 5, endQuote).trim();
 
-        const LANDER_NAME = "cocoa-temper";
+        const LANDER_NAME = "citywing-patrol";
         // если ссылка относительная — превращаем в абсолютную
         if (imageUrl && !/^https?:\/\//i.test(imageUrl)) {
           try {
